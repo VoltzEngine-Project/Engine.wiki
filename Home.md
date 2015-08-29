@@ -8,8 +8,8 @@ Voltz Engine comes pre-built with content that can be access by any mod. Mainly 
 For users the only other thing is a command plugin system like Permissions Ex
 
 For Developers this is a larger list of features to help make mods easier
-* Explosive Framework - System that allows easy creation & detonation of explosives
-* Packet Framework - easy syncing of data between client and server
+* [Explosive Framework](https://github.com/BuiltBrokenModding/VoltzEngine/wiki/Explosive-Framework) - System that allows easy creation & detonation of explosives
+* [Packet Framework](https://github.com/BuiltBrokenModding/VoltzEngine/wiki/Packet-Framework) - easy syncing of data between client and server
 * Mod Manager - helper object that allows easy registration, creation, and sanity checking of Items and Blocks
 * Vector Lib - series of objects that allow easy management and manipulation for location data
 * Tile Framework - A work around for having a class and tile for each new block
