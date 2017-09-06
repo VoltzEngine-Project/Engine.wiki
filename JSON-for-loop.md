@@ -3,6 +3,12 @@ The for-loop was added to save time in implementing repeat data entries. It allo
 ### Note
 Not all processors or sub processors implement the for-loop. Check each processor's source or wiki entry to see if it is supported.
 
+### Supported Use
+* Textures
+* Models
+* Multi-Block Data
+* Render States
+
 # Format
 ```JSON
  "processorKey": {
